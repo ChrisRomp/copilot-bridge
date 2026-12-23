@@ -48,7 +48,7 @@
     "@mattermost/types": "^11.9.0",
     "@slack/bolt": "^5.1.0",
     "better-sqlite3": "^13.0.3",
-    "cron": "^4.4.0",
+    "cron": "^5.0.1",
     "cronstrue": "^3.25.0",
     "follow-redirects": "^1.16.0",
     "luxon": "^3.7.2",
